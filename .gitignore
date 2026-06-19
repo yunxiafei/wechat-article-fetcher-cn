@@ -1,0 +1,9 @@
+# Sensitive / local files
+config.json
+.env
+*.token
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
