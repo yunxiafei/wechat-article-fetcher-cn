@@ -3,7 +3,7 @@ name: wechat-article-fetcher
 slug: wechat-article-fetcher-cn
 displayName: "WeChat Article Fetcher"
 description: "Fetch WeChat (公众号) articles as self-contained, readable HTML files. Use when the user wants to back up, archive, or mirror WeChat articles (from IMA, from a URL in hand, or anywhere), when IMA has them as media_type=3 or media_type=6, when articles are inaccessible from IMA client (限流 220021 / 文件拒绝 220030), or when they need offline browsing of articles originally behind the WeChat paywall/login wall."
-version: 2.0.0
+version: 2.0.1
 author: Hermes Agent (云下飞's yxxf_cloud KB)
 license: MIT
 platforms: [linux, macos]
