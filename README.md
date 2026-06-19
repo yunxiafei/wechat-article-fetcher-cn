@@ -4,7 +4,7 @@
 > 支持单篇文章 URL 抓取与 IMA 知识库批量导出
 
 [![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)]()
-[![License](https://img.shields.io/badge/license-MIT-green.svg)]()
+[![License](https://img.shields.io/badge/license-GPL-3.0-green.svg)]()
 [![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS-lightgrey)]()
 
 ---
@@ -262,7 +262,7 @@ wechat-article-fetcher-cn/
 
 ## 📜 许可证
 
-MIT License © 2026 云下飞
+GPL-3.0 License © 2026 云下飞
 
 ---
 
